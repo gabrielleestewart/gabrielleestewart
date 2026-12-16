@@ -36,6 +36,13 @@ Outside the code, I'm a theater and film lover who is always hunting for new mus
 
 <a href="https://github.com/gabrielleestewart?tab=repositories"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=13294B&text=Projects&fontSize=36&fontColor=FFFFFF&fontAlignY=28&section=header" width="100%" alt="Projects"></a>
 
+### Kinnect
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+
+- **Problem:** Finding a dog is one thing. Agreeing on one is another.
+- **Built:** A dog adoption site where you can search real listings, find no-kill shelters and share a shortlist. Built with Kennedy Cameron for COMP 426.
+- **Result:** Earned a perfect score. Scanning descriptions raised dogs with a listed or estimated age from 5% to 46% in a sample of 336. [Visit the site](https://getkinnect.vercel.app) · [See the repo](https://github.com/gabrielleestewart/kinnect) · [Watch the demo](https://youtu.be/AiGQh8AGSbc)
+
 ### Cardio
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white">
 
