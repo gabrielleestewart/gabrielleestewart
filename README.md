@@ -41,7 +41,7 @@ Outside the code, I'm a theater and film lover who is always hunting for new mus
 
 - **Problem:** Making flashcards from lecture slides and PDFs takes longer than studying them.
 - **Built:** An app that generates study decks with AI, with performance tracking and study views. Team of four.
-- **Result:** A tuned model that reads 4x more of long documents. [See the repo](https://github.com/gabrielleestewart/cardio-showcase)
+- **Result:** Deployed on the course platform. Cut card generation from about 60 seconds to 5. [See the repo](https://github.com/gabrielleestewart/cardio-showcase)
 
 ### Bubble
 <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white">
