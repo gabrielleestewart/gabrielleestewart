@@ -39,9 +39,9 @@ Outside the code, I'm a theater and film lover who is always hunting for new mus
 ### Cardio
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white">
 
-- **Problem:** Making flashcards from lecture slides and PDFs takes longer than studying them.
-- **Built:** An app that generates study decks with AI, with performance tracking and study views. Team of four.
-- **Result:** Deployed on the course platform. Cut card generation from about 60 seconds to 5. [See the repo](https://github.com/gabrielleestewart/cardio-showcase)
+- **Problem:** Making flashcards from lecture slides and PDFs eats study time.
+- **Built:** AI flashcards that bring back the ones you miss. I built tracking and practice mode and rewrote the AI prompt, on a UNC software engineering team of four.
+- **Result:** Deployed on the course platform. Cut card generation from about 60 seconds to 5. [See the repo](https://github.com/gabrielleestewart/cardio-showcase) · [Watch the demo](https://www.youtube.com/watch?v=qAdg9gOFjnE)
 
 ### Bubble
 <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white">
